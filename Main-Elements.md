@@ -43,13 +43,17 @@ Package-HTML\HTML\flex-with-carousel-thumbs.html - хз насчет ее мощ
 
 Package-HTML\HTML\gallery.html - Это то что нужно, когда посмотришь, то тут можно сделать типа даже не просто фото "сделанные у нас", а даже блок с фото сделанными в первом зале, во втором и в третьем) ну а можно просто использовать как галерею.
 
-Package-HTML/HTML/gallery-filter.html - галерея с фильтром.
+Package-HTML\HTML\gallery-filter.html - галерея с фильтром.
 
 ***
 
 * **услуги - то что пользователь у нас поимеет кроме фото**
 сюда входит чай, кофе, выездной фотограф, выездная сессия аренда оборудования, моделей, чего угодно в общем.
 
-Package-HTML/HTML/featured-boxes.html
+Package-HTML\HTML\featured-boxes.html
+
+Package-HTML\HTML\services-2.html - более достойный вариант
+
+Package-HTML\HTML\services-3.html - тоже самое, что и выше, только тут не кружечки)
 
 
